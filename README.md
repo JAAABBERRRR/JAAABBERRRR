@@ -1,16 +1,20 @@
-## Hi there 👋
+- WADDUPP︕ ˎˊ˗
 
-<!--
-**JAAABBERRRR/JAAABBERRRR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Atabook is ↓
+- ## yourboyjabber.atabook.org
+Guestbook is ↓
+- ## https://yourboyjabber.carrd.co
 
-Here are some ideas to get you started:
+    
+ Just call me ANYTHING atp <3
+<img width="736" height="736" alt="1000040381" src="https://github.com/user-attachments/assets/12e47c01-add4-485b-ab7f-87d43565e638" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ TADAA! My third account ✦
+
+ In need of friends still 
+<img width="736" height="736" alt="1000040385" src="https://github.com/user-attachments/assets/162b9058-57e2-4bd9-9154-1880f79034a2" />
+
+
+Good ol' Jabber!
+ 
+ ψ(｀∇´)ψ
