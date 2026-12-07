@@ -1,7 +1,7 @@
 - WADDUPP︕ ˎˊ˗
 
 Atabook is ↓
-- ## yourboyjabber.atabook.org
+- ## https://yourboyjabber.atabook.org
 Guestbook is ↓
 - ## https://yourboyjabber.carrd.co
 
