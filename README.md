@@ -2,7 +2,7 @@
 
 Atabook is ↓
 - ## https://yourboyjabber.atabook.org
-Guestbook is ↓
+Cardd is ↓
 - ## https://yourboyjabber.carrd.co
 
     
